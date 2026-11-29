@@ -1,9 +1,9 @@
 {
-  "packSeq": 4,
-  "packVersion": "1.2.1",
-  "file": "ssr-official-knowledge-1.2.1.ssrk",
-  "sha256": "b1abe864514a4d929457ea9e87b4e6a5801c04c58d3dd5a03b8e3578ee5e7471",
-  "date": "2026-11-28",
+  "packSeq": 5,
+  "packVersion": "1.2.2",
+  "file": "ssr-official-knowledge-1.2.2.ssrk",
+  "sha256": "ef3df4ddd6772e98e334c112496c216c70c95a2f6743306fcb3e849d932827ac",
+  "date": "2026-11-29",
   "appMin": "1.4.1",
-  "appMax": "1.4.2"
+  "appMax": "1.4.3"
 }
