@@ -1,0 +1,1 @@
+var e=`ssr-exam-set-import-preview`,t={maxFileBytes:5242880,maxZipEntries:400,maxUncompressedBytes:67108864,maxRows:2600,maxColumns:60};export{e as n,t};
