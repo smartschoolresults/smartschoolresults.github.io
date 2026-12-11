@@ -1,1 +1,0 @@
-var e=e=>{let t=Math.round(e*100);return t%100==0?`0`:t%10==0?`0.0`:`0.00`},t=(e,t)=>typeof e==`number`&&t?e.toFixed(t.split(`.`)[1]?.length??0).length:String(e??``).length;function n(e){for(let t of e.worksheets)t.views=[{...t.views[0]??{state:`normal`},showGridLines:!1}]}export{e as n,t as r,n as t};
