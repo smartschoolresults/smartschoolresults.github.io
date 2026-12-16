@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-DePvh3-m.js";var t=e(),n=e=>!!(e&&e.trim()&&e.trim()!==`—`);function r({value:e,grade:r}){return(0,t.jsxs)(t.Fragment,{children:[e,n(r)?(0,t.jsx)(`sup`,{className:`grade-sup`,children:r}):null]})}export{n,r as t};
