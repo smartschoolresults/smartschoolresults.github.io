@@ -1,0 +1,1 @@
+import{t as e}from"./parse-workbook-BfY7sZxs.js";self.onmessage=async t=>{try{let n=await e(t.data);self.postMessage({ok:!0,grids:n})}catch(e){self.postMessage({ok:!1,message:e instanceof Error?e.message:String(e)})}};
