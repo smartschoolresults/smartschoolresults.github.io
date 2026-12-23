@@ -1,0 +1,1 @@
+import{d as e}from"./workspace-state-CxBnWX8k.js";function t(e){try{return window.localStorage.getItem(e)}catch{return null}}function n(t,n){if(e())try{window.localStorage.setItem(t,n)}catch{}}export{n,t};

@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-Ccjcfemu.js";import{f as t,n}from"./chunk-Z7SQORRT-CFS07fAW.js";import{d as r}from"./context-C4Z67Qi3.js";var i=e();function a({to:e,...a}){let o=t();return(0,i.jsx)(n,{...a,to:typeof e==`string`?r(e,o.pathname+o.search):e})}export{a as t};
